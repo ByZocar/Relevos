@@ -1,0 +1,30 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "projects": {
+    "onda-viva": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "angular",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "angular/main.ts", "tsConfig": "tsconfig.json",
+            "index": "angular/index.html", "outputPath": "dist/onda-viva",
+            "assets": [
+              { "glob": "**/*", "input": "web/assets", "output": "assets" },
+              { "glob": "*.webmanifest", "input": "web", "output": "." }
+            ],
+            "styles": ["web/styles.css"], "outputHashing": "all"
+          }
+        },
+        "serve": {
+          "builder": "@angular/build:dev-server",
+          "options": { "buildTarget": "onda-viva:build" }
+        }
+      }
+    }
+  },
+  "cli": { "analytics": false }
+}

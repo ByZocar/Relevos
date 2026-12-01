@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Onda Viva · Bitácora de relevos",
+  "short_name": "Onda Viva",
+  "lang": "es-CO",
+  "description": "Coordina los relevos de la emisora Onda Viva.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#211b39",
+  "background_color": "#f7f6fb",
+  "icons": [
+    { "src": "./assets/onda-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "./assets/onda-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

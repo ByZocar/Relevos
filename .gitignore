@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.angular/
+.vercel/
+*.zip
+
+.vercel
+__pycache__/
